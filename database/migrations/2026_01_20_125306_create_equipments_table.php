@@ -8,7 +8,7 @@ return new class extends Migration
 {
     public function up(): void
     {
-        Schema::create('equipments', function (Blueprint $table) {
+        Schema::create('equipments', function (Blueprint $table) { // Pastikan nama tabel adalah 'equipments'
             $table->id();
             $table->string('name');
             $table->string('slug')->unique();
@@ -24,6 +24,6 @@ return new class extends Migration
 
     public function down(): void
     {
-        Schema::dropIfExists('equipments');
+        Schema::dropIfExists('equipments'); // Pastikan nama tabel adalah 'equipments'
     }
 };
